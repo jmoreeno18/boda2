@@ -1,270 +1,371 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>María &amp; Sergio · 26 de junio de 2027</title>
-  <meta name="description" content="Nos casamos el 26 de junio de 2027 en Casa Lorenzo, Villarrobledo. ¡Queremos celebrarlo contigo!">
-  <meta name="theme-color" content="#f6f1e9">
-
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="María &amp; Sergio · ¡Nos casamos!">
-  <meta property="og:description" content="26 de junio de 2027 · Casa Lorenzo, Villarrobledo. Confirma tu asistencia aquí.">
-  <meta property="og:image" content="img/og.jpg">
-
-  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="img/cascada.jpg">
-  <link rel="stylesheet" href="css/styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boda de María y Sergio</title>
+<meta name="description" content="Nos casamos el 26 de junio de 2027 en Casa Lorenzo, Villarrobledo. Aquí tenéis todos los detalles y podéis confirmar vuestra asistencia.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#123e35">
+<meta property="og:type" content="website">
+<meta property="og:title" content="María y Sergio se casan">
+<meta property="og:description" content="26 de junio de 2027 · Casa Lorenzo, Villarrobledo. Confirma tu asistencia aquí.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<style>
+/* ===== Colores y letras ===== */
+@font-face{font-family:Letra;src:url(fuentes/letra.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Texto;src:url(fuentes/texto.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Texto;font-weight:700;src:url(fuentes/texto-b.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light;--verde:#123e35;--medio:#2f7565;--amarillo:#f6cd45;--claro:#fdf3cf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--verde);color:var(--verde);font:19px/1.5 Texto,Georgia,serif;overflow-x:clip;text-align:center}
+h1,h2{font-family:Letra,"Snell Roundhand",cursive;font-weight:400;line-height:1.05;margin:0;word-spacing:.14em;text-wrap:balance}
+h2{font-size:clamp(50px,9vw,72px)}
+h3{font-size:23px;line-height:1.2;margin:0}
+p{margin:10px 0 0;text-wrap:pretty}
+section{position:relative;padding:clamp(110px,16vw,150px) max(6vw,22px) clamp(90px,12vw,130px)}
+.osc{background:var(--verde);color:var(--claro)}.cla{background:var(--claro)}
+.c{max-width:900px;margin:auto}.e{max-width:560px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:8px 28px;border:0;border-radius:99px;background:var(--verde);color:var(--claro);font:700 18px/1.2 Texto,Georgia,serif;text-decoration:none;cursor:pointer}
+.osc .btn{background:var(--amarillo);color:var(--verde)}
+.btn:hover{filter:brightness(1.1)}
+:focus-visible{outline:3px solid #c9862a;outline-offset:3px}
+.ramo{position:absolute;z-index:2;top:0;left:50%;width:min(460px,96vw);transform:translate(-50%,-52%);pointer-events:none}
+.pend{display:block;border:1.5px dashed currentColor;border-radius:12px;padding:12px 16px;margin-top:14px;font-size:17px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
 
-  <!-- PORTADA -->
-  <header class="hero">
-    <div class="hero__photo" role="img" aria-label="María y Sergio frente a una cascada"></div>
-    <div class="hero__content">
-      <p class="hero__quote">«Y ahora sé que la salvación está dentro de un beso»</p>
-      <p class="eyebrow">Nos casamos</p>
-      <h1 class="hero__names">María <span class="amp">&amp;</span> Sergio</h1>
-      <div class="hero__date">
-        <span>Sábado</span>
-        <strong>26 · 06 · 2027</strong>
-        <span>Villarrobledo</span>
-      </div>
-      <a class="btn btn--light" href="#confirmar">Confirmar asistencia</a>
+<!-- Dibujos que se reutilizan en la página -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="p1" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#e3a52b"/><stop offset="1" stop-color="#fbdf72"/></linearGradient>
+<linearGradient id="p2" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#e9b033"/><stop offset="1" stop-color="#ffec9c"/></linearGradient>
+<linearGradient id="p3" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#dd9a22"/><stop offset="1" stop-color="#fbd863"/></linearGradient>
+<g id="rosa"><path transform="rotate(-0)" d="M0 2C-15-4 -17 -31 -3 -31Q0 -28 4 -31C17 -31 15-4 0 2Z" fill="url(#p1)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(49)" d="M0 2C-15-4 -17 -31 -3 -31Q0 -28 4 -31C17 -31 15-4 0 2Z" fill="url(#p1)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(90)" d="M0 2C-15-4 -17 -31 -3 -31Q0 -28 4 -31C17 -31 15-4 0 2Z" fill="url(#p1)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(132)" d="M0 2C-15-4 -17 -31 -3 -31Q0 -28 4 -31C17 -31 15-4 0 2Z" fill="url(#p1)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(181)" d="M0 2C-15-4 -17 -32 -3 -32Q0 -29 4 -32C17 -32 15-4 0 2Z" fill="url(#p1)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(221)" d="M0 2C-15-4 -17 -30 -3 -30Q0 -27 4 -30C17 -30 15-4 0 2Z" fill="url(#p1)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(266)" d="M0 2C-15-4 -17 -32 -3 -32Q0 -29 4 -32C17 -32 15-4 0 2Z" fill="url(#p1)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(317)" d="M0 2C-15-4 -17 -29 -3 -29Q0 -26 4 -29C17 -29 15-4 0 2Z" fill="url(#p1)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(25)" d="M0 2C-13-4 -15 -26 -3 -26Q0 -23 3 -26C15 -26 13-4 0 2Z" fill="url(#p2)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(73)" d="M0 2C-13-4 -15 -24 -3 -24Q0 -22 3 -24C15 -24 13-4 0 2Z" fill="url(#p2)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(119)" d="M0 2C-13-4 -15 -22 -3 -22Q0 -20 3 -22C15 -22 13-4 0 2Z" fill="url(#p2)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(175)" d="M0 2C-13-4 -15 -22 -3 -22Q0 -20 3 -22C15 -22 13-4 0 2Z" fill="url(#p2)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(223)" d="M0 2C-13-4 -15 -23 -3 -23Q0 -21 3 -23C15 -23 13-4 0 2Z" fill="url(#p2)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(272)" d="M0 2C-13-4 -15 -24 -3 -24Q0 -21 3 -24C15 -24 13-4 0 2Z" fill="url(#p2)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(328)" d="M0 2C-13-4 -15 -25 -3 -25Q0 -23 3 -25C15 -25 13-4 0 2Z" fill="url(#p2)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(5)" d="M0 2C-10-4 -12 -18 -2 -18Q0 -16 2 -18C12 -18 10-4 0 2Z" fill="url(#p3)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(65)" d="M0 2C-10-4 -12 -18 -2 -18Q0 -16 2 -18C12 -18 10-4 0 2Z" fill="url(#p3)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(125)" d="M0 2C-10-4 -12 -16 -2 -16Q0 -15 2 -16C12 -16 10-4 0 2Z" fill="url(#p3)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(190)" d="M0 2C-10-4 -12 -19 -2 -19Q0 -17 2 -19C12 -19 10-4 0 2Z" fill="url(#p3)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(248)" d="M0 2C-10-4 -12 -18 -2 -18Q0 -16 2 -18C12 -18 10-4 0 2Z" fill="url(#p3)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(303)" d="M0 2C-10-4 -12 -16 -2 -16Q0 -14 2 -16C12 -16 10-4 0 2Z" fill="url(#p3)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(28)" d="M0 2C-7-4 -8 -8 -1 -8Q0 -7 2 -8C8 -8 7-4 0 2Z" fill="url(#p2)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(105)" d="M0 2C-7-4 -8 -10 -1 -10Q0 -9 2 -10C8 -10 7-4 0 2Z" fill="url(#p2)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(177)" d="M0 2C-7-4 -8 -10 -1 -10Q0 -9 2 -10C8 -10 7-4 0 2Z" fill="url(#p2)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(251)" d="M0 2C-7-4 -8 -11 -1 -11Q0 -10 2 -11C8 -11 7-4 0 2Z" fill="url(#p2)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><path transform="rotate(313)" d="M0 2C-7-4 -8 -9 -1 -9Q0 -8 2 -9C8 -9 7-4 0 2Z" fill="url(#p2)" stroke="#c98f1e" stroke-opacity=".38" stroke-width=".7"/><circle r="3.4" fill="#c9862a"/></g>
+<g id="hojaA"><path d="M0 0C13-12 13-34 0-50C-13-34-13-12 0 0Z" fill="#7d9c5a"/><path d="M0 0C13-12 13-34 0-50Z" fill="#5f8046"/><path d="M0 0V-44" stroke="#b5c98d" stroke-width="1"/></g>
+<g id="hojaB"><path d="M0 0C9-14 9-36 0-54C-9-36-9-14 0 0Z" fill="#b3c48a"/><path d="M0 0C9-14 9-36 0-54Z" fill="#94a96c"/><path d="M0 0V-48" stroke="#dbe5b8" stroke-width="1"/></g>
+<g id="capullo"><path d="M0 14C-16 8-13-14 0-20C13-14 16 8 0 14Z" fill="url(#p1)"/><path d="M0 14C-4 2 2-12 9-12C14 0 12 10 0 14Z" fill="#e3a52b"/><path d="M0 22C-13 14-11 4-10 0Q-3 10 0 10Q3 10 10 0C11 4 13 14 0 22Z" fill="#6f8f4f"/></g>
+<g id="espiga"><path d="M0 0Q4-30 0-66" fill="none" stroke="#8fa56a" stroke-width="1.6"/><circle cx="5" cy="-26" r="3.4" fill="#fffdf2" stroke="#d8d3a8" stroke-width=".6"/><circle cx="-5" cy="-31" r="3.2" fill="#fffdf2" stroke="#d8d3a8" stroke-width=".6"/><circle cx="4" cy="-36" r="3.0" fill="#fffdf2" stroke="#d8d3a8" stroke-width=".6"/><circle cx="-4" cy="-41" r="2.8" fill="#fffdf2" stroke="#d8d3a8" stroke-width=".6"/><circle cx="3" cy="-46" r="2.6" fill="#fffdf2" stroke="#d8d3a8" stroke-width=".6"/><circle cx="-3" cy="-51" r="2.4" fill="#fffdf2" stroke="#d8d3a8" stroke-width=".6"/><circle cx="3" cy="-56" r="2.2" fill="#fffdf2" stroke="#d8d3a8" stroke-width=".6"/><circle cx="-2" cy="-61" r="2.0" fill="#fffdf2" stroke="#d8d3a8" stroke-width=".6"/><circle cx="2" cy="-66" r="1.8" fill="#fffdf2" stroke="#d8d3a8" stroke-width=".6"/></g>
+<symbol id="ramo" viewBox="-12 0 424 170"><path d="M12 98L21 100L31 102L40 104L50 106L59 107L68 108L78 108L87 108L97 108L106 107L115 106L125 104L134 102L144 100L153 98L162 96L172 93L181 91L191 88L200 86L209 84L219 82L228 80L238 78L247 77L256 76L266 76L275 76L285 76L294 77L303 78L313 80L322 82L332 84L341 86L350 88L360 91L369 93L379 96L388 98" fill="none" stroke="#6d8a4e" stroke-width="2.4" stroke-linecap="round"/><use href="#hojaA" transform="translate(16 99) rotate(-128) scale(0.81)"/><use href="#hojaA" transform="translate(50 106) rotate(-26) scale(0.86)"/><use href="#hojaA" transform="translate(87 108) rotate(169) scale(0.95)"/><use href="#hojaA" transform="translate(125 104) rotate(-72) scale(0.90)"/><use href="#hojaA" transform="translate(162 96) rotate(235) scale(1.03)"/><use href="#hojaA" transform="translate(200 86) rotate(-79) scale(1.14)"/><use href="#hojaA" transform="translate(238 78) rotate(231) scale(0.98)"/><use href="#hojaB" transform="translate(275 76) rotate(290) scale(0.91)"/><use href="#hojaA" transform="translate(313 80) rotate(13) scale(0.85)"/><use href="#hojaA" transform="translate(350 88) rotate(90) scale(0.86)"/><use href="#hojaB" transform="translate(384 97) rotate(41) scale(0.74)"/><use href="#hojaA" transform="translate(103 107) rotate(190) scale(0.98)"/><use href="#hojaA" transform="translate(325 82) rotate(-23) scale(0.84)"/><use href="#hojaA" transform="translate(129 103) rotate(-99) scale(0.93)"/><use href="#hojaA" transform="translate(72 108) rotate(-116) scale(0.85)"/><use href="#hojaA" transform="translate(239 78) rotate(228) scale(1.02)"/><use href="#hojaA" transform="translate(102 107) rotate(4) scale(0.93)"/><use href="#hojaB" transform="translate(208 84) rotate(-33) scale(1.07)"/><use href="#hojaA" transform="translate(333 84) rotate(9) scale(0.91)"/><use href="#hojaA" transform="translate(294 77) rotate(-6) scale(0.92)"/><use href="#hojaA" transform="translate(30 102) rotate(-20) scale(0.76)"/><use href="#hojaB" transform="translate(64 107) rotate(25) scale(0.88)"/><use href="#hojaA" transform="translate(368 93) rotate(-9) scale(0.80)"/><use href="#hojaA" transform="translate(276 76) rotate(-1) scale(0.98)"/><use href="#hojaB" transform="translate(37 104) rotate(-19) scale(0.77)"/><use href="#hojaB" transform="translate(150 99) rotate(-95) scale(1.04)"/><use href="#hojaA" transform="translate(61 107) rotate(-8) scale(0.89)"/><use href="#hojaB" transform="translate(367 93) rotate(-7) scale(0.81)"/><use href="#hojaB" transform="translate(261 76) rotate(83) scale(0.92)"/><use href="#hojaB" transform="translate(55 106) rotate(16) scale(0.83)"/><use href="#hojaB" transform="translate(273 76) rotate(81) scale(0.90)"/><use href="#hojaB" transform="translate(23 101) rotate(-125) scale(0.76)"/><use href="#hojaB" transform="translate(54 106) rotate(165) scale(0.82)"/><use href="#hojaA" transform="translate(242 78) rotate(-51) scale(0.99)"/><use href="#hojaA" transform="translate(199 86) rotate(-47) scale(1.12)"/><use href="#hojaB" transform="translate(250 77) rotate(-54) scale(0.98)"/><use href="#hojaA" transform="translate(358 90) rotate(26) scale(0.82)"/><use href="#hojaA" transform="translate(279 76) rotate(283) scale(0.95)"/><use href="#hojaB" transform="translate(324 82) rotate(291) scale(0.85)"/><use href="#hojaB" transform="translate(182 90) rotate(-79) scale(1.02)"/><use href="#hojaA" transform="translate(28 102) rotate(170) scale(0.82)"/><use href="#hojaA" transform="translate(253 77) rotate(254) scale(1.05)"/><use href="#hojaA" transform="translate(305 79) rotate(-37) scale(0.86)"/><use href="#hojaA" transform="translate(249 77) rotate(97) scale(0.96)"/><use href="#hojaA" transform="translate(108 106) rotate(-104) scale(0.94)"/><use href="#hojaB" transform="translate(79 108) rotate(21) scale(0.93)"/><use href="#espiga" transform="translate(50 106) rotate(-50) scale(0.93)"/><use href="#espiga" transform="translate(98 107) rotate(-28) scale(0.97)"/><use href="#espiga" transform="translate(147 99) rotate(-12) scale(1.01)"/><use href="#espiga" transform="translate(253 77) rotate(14) scale(1.01)"/><use href="#espiga" transform="translate(302 78) rotate(30) scale(0.97)"/><use href="#espiga" transform="translate(350 88) rotate(52) scale(0.93)"/><use href="#espiga" transform="translate(125 104) rotate(200) scale(0.99)"/><use href="#espiga" transform="translate(275 76) rotate(160) scale(0.99)"/><use href="#espiga" transform="translate(200 86) rotate(178) scale(1.05)"/><use href="#capullo" transform="translate(20 104) rotate(-63) scale(0.6)"/><use href="#capullo" transform="translate(46 78) rotate(-54) scale(0.75)"/><use href="#capullo" transform="translate(378 76) rotate(62) scale(0.6)"/><use href="#capullo" transform="translate(352 102) rotate(53) scale(0.75)"/><use href="#capullo" transform="translate(100 118) rotate(-35) scale(0.7)"/><use href="#capullo" transform="translate(300 118) rotate(35) scale(0.7)"/><ellipse cx="79" cy="105" rx="19" ry="18" fill="#0b2a23" opacity=".16"/><use href="#rosa" transform="translate(76 100) rotate(39) scale(0.62)"/><ellipse cx="329" cy="101" rx="19" ry="17" fill="#0b2a23" opacity=".16"/><use href="#rosa" transform="translate(326 96) rotate(48) scale(0.6)"/><ellipse cx="115" cy="85" rx="25" ry="24" fill="#0b2a23" opacity=".16"/><use href="#rosa" transform="translate(112 80) rotate(10) scale(0.82)"/><ellipse cx="293" cy="83" rx="25" ry="23" fill="#0b2a23" opacity=".16"/><use href="#rosa" transform="translate(290 78) rotate(25) scale(0.8)"/><ellipse cx="179" cy="65" rx="23" ry="21" fill="#0b2a23" opacity=".16"/><use href="#rosa" transform="translate(176 60) rotate(54) scale(0.74)"/><ellipse cx="235" cy="65" rx="24" ry="22" fill="#0b2a23" opacity=".16"/><use href="#rosa" transform="translate(232 60) rotate(50) scale(0.76)"/><ellipse cx="155" cy="105" rx="33" ry="30" fill="#0b2a23" opacity=".16"/><use href="#rosa" transform="translate(152 100) rotate(44) scale(1.05)"/><ellipse cx="253" cy="107" rx="33" ry="31" fill="#0b2a23" opacity=".16"/><use href="#rosa" transform="translate(250 102) rotate(57) scale(1.08)"/><ellipse cx="205" cy="95" rx="40" ry="38" fill="#0b2a23" opacity=".16"/><use href="#rosa" transform="translate(202 90) rotate(14) scale(1.3)"/></symbol>
+</defs></svg>
+
+<style>
+.hero{min-height:100svh;display:grid;grid-template-rows:auto 1fr;padding:clamp(30px,6vh,60px) 0 0;overflow:hidden}
+.hero h1{font-size:clamp(82px,25vw,150px);line-height:.82;margin:10px 0 0;color:#fff6d8}
+.hero h1 span{display:block}
+.hero .f{font-size:21px;margin:22px 0 0}
+.arco{position:relative;margin-top:84px;min-height:min(128vw,72svh)}
+.arco>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:44% 62%;border-radius:50vw 50vw 0 0/46vw 46vw 0 0}
+.arco .ramo{width:min(440px,100%);transform:translate(-50%,-58%)}
+.arco .ramo use{transform-origin:200px 90px;animation:brota 1.2s cubic-bezier(.2,.8,.3,1) both}
+@keyframes brota{from{transform:scale(.6);opacity:0}}
+@media(min-width:800px){.hero{grid-template:1fr/1fr 1fr;align-items:center;padding:0 0 0 5vw}.arco{align-self:end;height:calc(100svh - 120px);margin:120px 6vw 0 0}.arco>img{border-radius:999px 999px 0 0}.arco .ramo{width:min(560px,118%)}}
+</style>
+<header class="hero osc">
+  <div><p style="margin:0;font-size:21px">¡Nos casamos!</p>
+    <h1><span>María</span><span>y Sergio</span></h1>
+    <p class="f">Sábado, 26 de junio de 2027<br>Villarrobledo, Albacete</p></div>
+  <div class="arco"><svg class="ramo" viewBox="-12 0 424 170" aria-hidden="true"><use href="#ramo" x="-12" y="0" width="424" height="170"/></svg><img src="img/portada.jpg" alt="María y Sergio, de la mano, bajo una cascada entre paredes de roca"></div>
+</header>
+
+<style>
+.mes{width:100%;max-width:400px;margin:22px auto 0;border-collapse:collapse;table-layout:fixed;font-variant-numeric:lining-nums}
+.mes caption{font-weight:700;font-size:23px;padding-bottom:12px}
+.mes th{font-size:17px;padding:6px 0;border-bottom:1.5px solid #d9b440}
+.mes td{position:relative;height:50px;padding:0;font-size:20px}
+.mes .dia svg{position:absolute;left:50%;top:50%;width:74px;height:74px;margin:-37px 0 0 -37px}
+.mes .dia b{position:relative;display:grid;place-items:center;width:36px;height:36px;margin:auto;border-radius:50%;background:var(--verde);color:#fff}
+.cuenta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:520px;margin:26px auto 0}
+.cuenta b{display:block;font-size:clamp(40px,12vw,66px);line-height:1;font-weight:400;font-variant-numeric:lining-nums tabular-nums}
+.cuenta div+div{border-left:1.5px solid #d9b440}
+</style>
+<style>
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,340px);gap:16px;margin:34px calc(-1*max(6vw,22px)) 0;padding:0 max(6vw,22px) 6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{margin:0;scroll-snap-align:center}
+.gal img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 14px 14px;background:#e9dcae}
+.gal figure:nth-child(2) img{border-radius:14px}
+.flechas{display:flex;justify-content:center;gap:12px;margin-top:18px}
+.flechas button{width:48px;height:48px;border:1.5px solid var(--verde);border-radius:50%;background:none;color:var(--verde);font:24px/1 Texto,Georgia,serif;cursor:pointer}
+@media(min-width:900px){.gal{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr));margin:34px auto 0;padding:0;max-width:1000px;overflow:visible}.flechas{display:none}}
+</style>
+<section class="cla" id="fecha"><svg class="ramo" viewBox="-12 0 424 170" aria-hidden="true"><use href="#ramo" x="-12" y="0" width="424" height="170"/></svg>
+  <h2>Apuntad el día</h2>
+  <table class="mes"><caption>Junio de 2027</caption>
+    <thead><tr><th scope="col" abbr="lunes">L</th><th scope="col" abbr="martes">M</th><th scope="col" abbr="miércoles">X</th><th scope="col" abbr="jueves">J</th><th scope="col" abbr="viernes">V</th><th scope="col" abbr="sábado">S</th><th scope="col" abbr="domingo">D</th></tr></thead>
+    <tbody>
+      <tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>
+      <tr><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr>
+      <tr><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr>
+      <tr><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td class="dia"><svg viewBox="-34 -34 68 68" aria-hidden="true"><use href="#rosa"/></svg><b>26</b></td><td>27</td></tr>
+      <tr><td>28</td><td>29</td><td>30</td><td></td><td></td><td></td><td></td></tr>
+    </tbody></table>
+  <div class="bot"><a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Boda%20de%20Mar%C3%ADa%20y%20Sergio&amp;dates=20270626T190000/20270627T040000&amp;ctz=Europe/Madrid&amp;location=Casa%20Lorenzo%2C%20Ctra.%20N-310%20km%20138%2C%20Villarrobledo%2C%20Albacete">Google Calendar</a>
+  <a class="btn" href="boda-maria-sergio.ics" download>Otro calendario</a></div>
+  <h2 style="margin-top:72px">Cada vez falta menos</h2>
+  <div class="cuenta"><div><b id="dd">–</b>días</div><div><b id="hh">–</b>horas</div><div><b id="mm">–</b>min</div><div><b id="ss">–</b>seg</div></div>
+  <h2 style="margin-top:84px">Nosotros tres</h2>
+  <p class="e">Del Pirineo al mar, y casi siempre con Roma.</p>
+  <div class="gal" id="gal" tabindex="0" aria-label="Fotos de María, Sergio y Roma">
+    <figure><img src="img/galeria-1.jpg" alt="María y Sergio con Roma en brazos junto al mar" loading="lazy"></figure>
+    <figure><img src="img/galeria-2.jpg" alt="María y Sergio sentados frente al mar" loading="lazy"></figure>
+    <figure><img src="img/galeria-3.jpg" alt="María y Sergio en un prado de montaña con Roma" loading="lazy" style="object-position:50% 72%"></figure>
+  </div>
+  <div class="flechas"><button type="button" id="ant" aria-label="Foto anterior">‹</button><button type="button" id="sig" aria-label="Foto siguiente">›</button></div>
+</section>
+<style>
+.bot{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:26px}
+.plan{list-style:none;margin:30px auto 0;padding:0;max-width:430px;text-align:left}
+.plan li{position:relative;display:grid;grid-template-columns:72px minmax(0,1fr);gap:44px;padding-bottom:30px}
+.plan li::before{content:"";position:absolute;left:93px;top:10px;bottom:-10px;border-left:1.5px solid var(--medio)}
+.plan li:last-child::before{display:none}
+.plan svg{position:absolute;left:79px;top:0;width:30px;height:30px}
+.plan time{font-size:23px;line-height:1.2;text-align:right;font-variant-numeric:lining-nums}
+</style>
+<section class="osc"><svg class="ramo" viewBox="-12 0 424 170" aria-hidden="true"><use href="#ramo" x="-12" y="0" width="424" height="170"/></svg>
+  <div class="e"><h2>La boda</h2>
+  <p style="font-size:23px">Sábado, 26 de junio de 2027<br>a las 19:00</p>
+  <h3 style="margin-top:22px">Casa Lorenzo</h3>
+  <p style="margin-top:4px">Ctra. N-310, km 138 (salida 132 de la A-43)<br>02600 Villarrobledo, Albacete</p>
+  <div class="bot"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel%20Casa%20Lorenzo%2C%20Villarrobledo">Ver en el mapa</a></div>
+  <h2 style="margin-top:84px">El plan del día</h2>
+  <ol class="plan" id="plan">
+    <li><time>19:00</time><div><h3>Ceremonia</h3>Os pedimos llegar unos minutos antes</div></li>
+    <li><time>20:15</time><div><h3>Cóctel</h3>Para brindar y saludar a todos</div></li>
+    <li><time>21:30</time><div><h3>Cena</h3>Pasamos a la mesa, y después, a celebrarlo</div></li>
+  </ol></div>
+</section>
+
+<style>
+.det{display:grid;gap:52px 56px;margin-top:44px}
+.det svg{display:block;width:62px;height:62px;margin:0 auto 12px;fill:none;stroke:var(--medio);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.det a:not(.btn){color:inherit;white-space:nowrap}
+@media(min-width:760px){.det{grid-template-columns:1fr 1fr}}
+</style>
+<section class="cla"><svg class="ramo" viewBox="-12 0 424 170" aria-hidden="true"><use href="#ramo" x="-12" y="0" width="424" height="170"/></svg>
+  <div class="c"><h2>Para que no os preocupéis de nada</h2>
+  <div class="det">
+    <div><svg viewBox="0 0 64 64"><path d="M6 16h46q6 0 6 8v22H6ZM6 32h52M20 16v16M34 16v16M48 16v16"/><circle cx="18" cy="47" r="6"/><circle cx="46" cy="47" r="6"/></svg><h3>Autobús gratuito</h3><p>Habrá autobús con salida desde Casa Lorenzo, para que disfrutéis sin pensar en el coche. Os confirmaremos los horarios más adelante. Si vais a usarlo, marcadlo en el formulario y os reservamos plaza.</p></div>
+    <div><svg viewBox="0 0 64 64"><path d="M8 40l6-16q2-6 8-6h20q6 0 8 6l6 16v12H8ZM8 40h48M14 52v4M50 52v4"/><circle cx="19" cy="46" r="3"/><circle cx="45" cy="46" r="3"/></svg><h3>Si venís sin coche</h3><p>Si llegáis a Villarrobledo en tren o en autobús y no tenéis cómo moveros hasta Casa Lorenzo, decídnoslo en el formulario.</p></div>
+    <div><svg viewBox="0 0 64 64"><path d="M14 56V8h20a14 14 0 0 1 0 28H14"/></svg><h3>Aparcamiento</h3><p>Casa Lorenzo tiene aparcamiento gratuito para los que vengáis en coche.</p></div>
+    <div><svg viewBox="0 0 64 64"><path d="M32 6c-12 0-20 9-20 20 0 15 20 32 20 32s20-17 20-32c0-11-8-20-20-20Z"/><circle cx="32" cy="26" r="7"/></svg><h3>Todo en el mismo sitio</h3><p>Ceremonia, cóctel y cena en Casa Lorenzo. Llegáis una vez y no hay que moverse en toda la noche.</p></div>
+  </div>
+  </div></section>
+
+<style>
+.hab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:640px;margin:34px auto 0}
+.hab div{padding:22px 8px;border:1.5px solid #d9b440;border-radius:999px 999px 14px 14px}
+.hab b{display:block;font:400 clamp(40px,10vw,60px)/1 Texto,Georgia,serif;color:var(--amarillo);font-variant-numeric:lining-nums}
+.hab span{display:block;margin-top:6px;font-size:17px}
+</style>
+<section class="osc"><svg class="ramo" viewBox="-12 0 424 170" aria-hidden="true"><use href="#ramo" x="-12" y="0" width="424" height="170"/></svg>
+  <div class="c"><h2>Si os quedáis a dormir</h2>
+  <p class="e">Nosotros nos encargamos de reservaros la habitación. El coste corre a cargo de cada invitado.</p>
+  <div class="hab"><div><b>46 €</b><span>Individual</span></div><div><b>60 €</b><span>Doble</span></div><div><b>78 €</b><span>Triple</span></div></div>
+  <p class="e" style="margin-top:22px">Decidnos en el formulario qué habitación preferís.</p></div>
+</section>
+
+<style>
+.conf{padding-bottom:70px}
+.conf .roma{display:block;width:min(380px,92%);margin:0 auto;border-radius:999px 999px 12px 12px;cursor:pointer}
+#sobre{transition:transform .9s cubic-bezier(.5,0,.9,.6)}
+.suelta #sobre{transform:translateY(430px) rotate(12deg)}
+.conf form{display:grid;gap:26px;margin-top:28px;text-align:left}
+.conf label,.conf legend{font-weight:700;padding:0}
+.conf small{display:block;font-weight:400;font-size:16px;margin-top:2px}
+.conf input[type=text],.conf select,.conf textarea{display:block;width:100%;min-height:52px;margin-top:6px;padding:10px 14px;border:1.5px solid var(--medio);border-radius:10px;background:#fff;color:var(--verde);font:400 19px Texto,Georgia,serif}
+.conf textarea{min-height:110px;resize:vertical}
+.conf fieldset{border:0;margin:0;padding:0}
+.op,.par{display:grid;grid-template-columns:1fr 1fr;gap:10px}.op{margin-top:8px}
+.op label{position:relative;display:grid;place-items:center;min-height:54px;padding:6px;border:1.5px solid var(--medio);border-radius:10px;cursor:pointer;text-align:center;font-weight:400}
+.op input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.op label:has(:checked){background:var(--medio);color:#fff;font-weight:700}
+.op label:has(:focus-visible){outline:3px solid #c9862a;outline-offset:3px}
+.persona{display:grid;gap:10px;padding:16px;border:1.5px solid #d9b440;border-radius:14px;background:#fffaf0}
+.persona h3{font-size:19px}
+.persona .nino{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:400}
+.persona .nino input{width:24px;height:24px;accent-color:var(--medio)}
+#personas{display:grid;gap:12px;margin-top:12px}
+.oculto{display:none!important}
+#aviso{min-height:1.5em;margin:0;text-align:center;font-weight:700}
+</style>
+<section class="cla conf" id="confirmar">
+  <svg class="ramo" viewBox="-12 0 424 170" aria-hidden="true"><use href="#ramo" x="-12" y="0" width="424" height="170"/></svg>
+  <svg class="roma" id="roma" viewBox="0 0 446 600" role="img" aria-label="Roma, la perra de agua de María y Sergio, sujeta el sobre de la invitación con la boca">
+    <image href="img/roma.jpg" width="446" height="625"/>
+    <g id="sobre"><image href="img/sobre.png" x="96" y="206" width="220" height="165" transform="rotate(7 205 230)"/></g>
+    <image href="img/morro.png" x="135" y="160" width="140" height="105"/>
+  </svg>
+  <div class="e" style="padding-top:34px">
+  <h2>¿Nos acompañáis?</h2>
+  <p>Roma está esperando respuesta. Rellenad un solo formulario por familia o grupo: nos ayudará muchísimo a organizarlo todo.</p>
+  <form id="f" novalidate>
+    <fieldset><legend>¿Quién rellena el formulario?</legend><div class="par" style="margin-top:6px">
+      <label for="nombre">Nombre<input type="text" id="nombre" autocomplete="given-name" maxlength="80"></label>
+      <label for="apellidos">Apellidos<input type="text" id="apellidos" autocomplete="family-name" maxlength="120"></label></div></fieldset>
+    <fieldset><legend>¿Vendréis a la boda?</legend><div class="op">
+      <label><input type="radio" name="va" id="va-si" value="Sí" checked>Sí, allí estaremos</label>
+      <label><input type="radio" name="va" id="va-no" value="No">No podremos ir</label></div></fieldset>
+    <div id="si" style="display:grid;gap:26px">
+      <div><label for="num">¿Cuántas personas vendréis?<small>Contándote a ti y también a los niños.</small>
+        <select id="num"></select></label>
+        <div id="personas"></div></div>
+      <fieldset><legend>¿Os reservamos habitación?<small>El coste corre a cargo de cada invitado.</small></legend><div class="op">
+        <label><input type="radio" name="hab" value="No" checked>No, gracias</label>
+        <label><input type="radio" name="hab" value="Individual (46 €)">Individual · 46 €</label>
+        <label><input type="radio" name="hab" value="Doble (60 €)">Doble · 60 €</label>
+        <label><input type="radio" name="hab" value="Triple (78 €)">Triple · 78 €</label></div></fieldset>
+      <fieldset><legend>¿Usaréis el autobús?<small>Sale desde Casa Lorenzo y es gratuito.</small></legend><div class="op">
+        <label><input type="radio" name="bus" id="bus-si" value="Sí">Sí</label>
+        <label><input type="radio" name="bus" value="No" checked>No</label></div>
+        <label for="plazas" id="caja-plazas" class="oculto" style="margin-top:12px">¿Cuántas plazas?<select id="plazas"></select></label></fieldset>
+      <fieldset><legend>¿Necesitaréis transporte en Villarrobledo?<small>Por ejemplo, si llegáis en tren o en autobús y no tenéis cómo ir hasta Casa Lorenzo.</small></legend><div class="op">
+        <label><input type="radio" name="coche" id="coche-si" value="Sí">Sí</label>
+        <label><input type="radio" name="coche" value="No" checked>No</label></div>
+        <label for="coche-detalle" id="caja-coche" class="oculto" style="margin-top:12px">Cuéntanos cómo llegáis<input type="text" id="coche-detalle" maxlength="300"></label></fieldset>
     </div>
-    <a class="hero__scroll" href="#bienvenida" aria-label="Bajar"><span></span></a>
-  </header>
+    <label for="mensaje">¿Algo más que queráis decirnos?<textarea id="mensaje" maxlength="1000"></textarea></label>
+    <button class="btn" id="enviar" type="submit">Enviar confirmación</button>
+    <p id="aviso" role="status"></p>
+  </form></div>
+</section>
+<footer class="osc" style="padding:44px 20px 60px"><h2>María y Sergio</h2></footer>
 
-  <main>
+<script>
+{
+// ---- Cambiad esto ----
+const FECHA = new Date('2027-06-26T19:00:00+02:00');
+const LISTA = '';    // dirección de Apps Script (acaba en /exec). Ver README.md.
+const WHATSAPP = ''; // solo si no hay LISTA: móvil con prefijo y sin "+", p. ej. 34600000000
+const MAX_PERSONAS = 10;
+// ----------------------
+const $ = id => document.getElementById(id);
+const valor = n => document.querySelector(`input[name="${n}"]:checked`).value;
 
-    <!-- BIENVENIDA + CUENTA ATRÁS -->
-    <section id="bienvenida" class="section section--narrow reveal">
-      <svg class="ornament" viewBox="0 0 120 20" aria-hidden="true"><path d="M0 10h46M74 10h46" stroke="currentColor" stroke-width=".8"/><circle cx="54" cy="10" r="6" fill="none" stroke="currentColor" stroke-width=".8"/><circle cx="66" cy="10" r="6" fill="none" stroke="currentColor" stroke-width=".8"/></svg>
-      <p class="lead">
-        Después de muchos caminos recorridos juntos —montañas, playas y alguna que otra cascada,
-        casi siempre con Roma tirando de la correa— ha llegado el momento de dar el paso más bonito.
-      </p>
-      <p class="lead">Y no se nos ocurre mejor forma de hacerlo que rodeados de las personas que más queremos.</p>
+const tic = () => {
+  const s = Math.max(0, Math.floor((FECHA - Date.now()) / 1000));
+  $('dd').textContent = Math.floor(s / 86400);
+  $('hh').textContent = Math.floor(s / 3600) % 24;
+  $('mm').textContent = Math.floor(s / 60) % 60;
+  $('ss').textContent = s % 60;
+};
+tic(); setInterval(tic, 1000);
 
-      <div class="countdown" id="countdown" aria-live="polite">
-        <div><span data-unit="dias">--</span><small>días</small></div>
-        <div><span data-unit="horas">--</span><small>horas</small></div>
-        <div><span data-unit="minutos">--</span><small>minutos</small></div>
-        <div><span data-unit="segundos">--</span><small>segundos</small></div>
-      </div>
+for (const li of $('plan').children) li.insertAdjacentHTML('afterbegin', '<svg viewBox="-34 -34 68 68" aria-hidden="true"><use href="#rosa"/></svg>');
 
-      <div class="calendar-links">
-        <a class="link" id="gcal" target="_blank" rel="noopener">Añadir a Google Calendar</a>
-        <span aria-hidden="true">·</span>
-        <a class="link" href="boda-maria-sergio.ics" download>Añadir a otro calendario</a>
-      </div>
-    </section>
+{ const g = $('gal'), paso = d => g.scrollBy({left: d * g.firstElementChild.offsetWidth, behavior: 'smooth'});
+  $('ant').addEventListener('click', () => paso(-1)); $('sig').addEventListener('click', () => paso(1));
+  g.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') paso(-1); if (e.key === 'ArrowRight') paso(1); }); }
 
-    <!-- PROGRAMA -->
-    <section id="programa" class="section section--tinted">
-      <div class="section__head reveal">
-        <p class="eyebrow">26 de junio de 2027</p>
-        <h2>Programa del día</h2>
-      </div>
+// ---- Formulario ----
+const opciones = (sel, desde, hasta) => { sel.innerHTML = ''; for (let i = desde; i <= hasta; i++) sel.add(new Option(i, i)); };
+opciones($('num'), 1, MAX_PERSONAS);
 
-      <ol class="timeline">
-        <li class="timeline__item reveal">
-          <div class="timeline__icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48"><circle cx="19" cy="28" r="10"/><circle cx="29" cy="28" r="10"/><path d="M19 18l2-6h6l2 6"/></svg>
-          </div>
-          <time>19:00</time>
-          <h3>Ceremonia</h3>
-          <p>En Casa Lorenzo. Os rogamos llegar unos minutos antes.</p>
-        </li>
-        <li class="timeline__item reveal">
-          <div class="timeline__icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48"><path d="M12 8h12l-2 12a4 4 0 0 1-8 0z"/><path d="M18 24v14M13 40h10"/><path d="M26 8h12l-2 12a4 4 0 0 1-8 0z"/><path d="M32 24v14M27 40h10"/></svg>
-          </div>
-          <time>20:15</time>
-          <h3>Cóctel</h3>
-          <p>Brindamos, picamos algo y disfrutamos del atardecer manchego.</p>
-        </li>
-        <li class="timeline__item reveal">
-          <div class="timeline__icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48"><circle cx="24" cy="26" r="11"/><circle cx="24" cy="26" r="6"/><path d="M7 10v10a3 3 0 0 0 3 3v15M10 10v8M13 10v10a3 3 0 0 1-3 3"/><path d="M40 10c-3 2-4 6-4 12h4v16"/></svg>
-          </div>
-          <time>21:30</time>
-          <h3>Cena y fiesta</h3>
-          <p>Pasamos a la mesa… y después, ¡a bailar hasta que el cuerpo aguante!</p>
-        </li>
-      </ol>
-    </section>
+let plazasTocadas = false;
+const pintaPersonas = () => {
+  const n = +$('num').value, caja = $('personas');
+  while (caja.children.length < n) {
+    const i = caja.children.length + 1, d = document.createElement('div');
+    d.className = 'persona';
+    d.innerHTML = `<h3>Persona ${i}</h3>
+      <label for="p${i}-nombre">Nombre y apellidos<input type="text" id="p${i}-nombre" maxlength="120"></label>
+      <label class="nino"><input type="checkbox" id="p${i}-nino">Es un niño o una niña</label>
+      <label for="p${i}-alergias">Alergias o intolerancias<small>Déjalo en blanco si no tiene.</small><input type="text" id="p${i}-alergias" maxlength="200"></label>`;
+    caja.append(d);
+  }
+  while (caja.children.length > n) caja.lastElementChild.remove();
+  const plazas = plazasTocadas ? Math.min(+$('plazas').value || n, n) : n;
+  opciones($('plazas'), 1, n); $('plazas').value = plazas;
+};
+// La primera persona se rellena sola con el nombre de quien escribe, hasta que la cambien a mano
+let primeraTocada = false;
+const rellenaPrimera = () => {
+  const p = $('p1-nombre');
+  if (p && !primeraTocada) p.value = `${$('nombre').value.trim()} ${$('apellidos').value.trim()}`.trim();
+};
+$('personas').addEventListener('input', e => { if (e.target.id === 'p1-nombre') primeraTocada = true; });
 
-    <!-- LUGAR -->
-    <section id="lugar" class="section">
-      <div class="place reveal">
-        <div class="place__text">
-          <p class="eyebrow">Dónde</p>
-          <h2>Casa Lorenzo</h2>
-          <p>Villarrobledo, Albacete</p>
-          <p class="muted">La ceremonia, el cóctel y la cena se celebrarán en el mismo lugar, así que solo tendrás que llegar una vez.</p>
-          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Casa+Lorenzo+Villarrobledo+Albacete" target="_blank" rel="noopener">Cómo llegar</a>
-        </div>
-        <div class="place__map">
-          <iframe title="Mapa de Casa Lorenzo, Villarrobledo" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-            src="https://maps.google.com/maps?q=Casa%20Lorenzo%20Villarrobledo%20Albacete&amp;z=13&amp;output=embed"></iframe>
-        </div>
-      </div>
-    </section>
+const muestra = () => {
+  const va = valor('va') === 'Sí';
+  $('si').classList.toggle('oculto', !va);
+  $('caja-plazas').classList.toggle('oculto', valor('bus') !== 'Sí');
+  $('caja-coche').classList.toggle('oculto', valor('coche') !== 'Sí');
+};
+pintaPersonas(); muestra();
 
-    <!-- GALERÍA -->
-    <section id="nosotros" class="section section--tinted">
-      <div class="section__head reveal">
-        <p class="eyebrow">Un poquito de nosotros</p>
-        <h2>Tres, contando a Roma</h2>
-      </div>
-      <div class="gallery reveal">
-        <figure class="gallery__item gallery__item--tall"><img src="img/montana.jpg" alt="María, Sergio y Roma en un prado de montaña" loading="lazy"></figure>
-        <figure class="gallery__item"><img src="img/playa-roma.jpg" alt="María y Sergio sujetando a Roma en la playa" loading="lazy"></figure>
-        <figure class="gallery__item"><img src="img/playa.jpg" alt="María y Sergio sentados junto al mar" loading="lazy"></figure>
-        <figure class="gallery__item gallery__item--wide">
-          <img src="img/roma.jpg" alt="Roma, la perra de agua de María y Sergio" loading="lazy">
-          <figcaption>Roma ya está practicando su mejor sonrisa para las fotos.</figcaption>
-        </figure>
-      </div>
-    </section>
+const datos = () => {
+  const va = valor('va') === 'Sí', n = +$('num').value;
+  const personas = va ? [...Array(n)].map((_, k) => ({
+    nombre: $(`p${k + 1}-nombre`).value.trim(),
+    nino: $(`p${k + 1}-nino`).checked,
+    alergias: $(`p${k + 1}-alergias`).value.trim()
+  })) : [];
+  return {
+    nombre: $('nombre').value.trim(), apellidos: $('apellidos').value.trim(), asiste: va ? 'Sí' : 'No', personas,
+    habitacion: va ? valor('hab') : '', autobus: va ? valor('bus') : '',
+    plazasAutobus: va && valor('bus') === 'Sí' ? +$('plazas').value : 0,
+    vehiculo: va ? valor('coche') : '', vehiculoDetalle: va && valor('coche') === 'Sí' ? $('coche-detalle').value.trim() : '',
+    mensaje: $('mensaje').value.trim()
+  };
+};
 
-    <!-- INFORMACIÓN PRÁCTICA -->
-    <section id="info" class="section">
-      <div class="section__head reveal">
-        <p class="eyebrow">Para que no te preocupes de nada</p>
-        <h2>Información práctica</h2>
-      </div>
+const falta = d => {
+  if (!d.nombre) return ['nombre', 'Falta tu nombre, para saber quién confirma.'];
+  if (!d.apellidos) return ['apellidos', 'Faltan tus apellidos.'];
+  const i = d.personas.findIndex(p => !p.nombre);
+  if (i >= 0) return [`p${i + 1}-nombre`, `Falta el nombre de la persona ${i + 1}.`];
+  return null;
+};
 
-      <div class="cards">
-        <article class="card reveal">
-          <h3>Alojamiento</h3>
-          <p>Si quieres quedarte a dormir, nosotros nos encargamos de reservarte la habitación. El coste corre a cargo de cada invitado.</p>
-          <ul class="prices">
-            <li><span>Individual</span><strong>46 €</strong></li>
-            <li><span>Doble</span><strong>60 €</strong></li>
-            <li><span>Triple</span><strong>78 €</strong></li>
-          </ul>
-          <p class="muted">Indícanos en el formulario qué tipo de habitación prefieres.</p>
-        </article>
+const texto = d => {
+  const l = [`¡Hola! Soy ${d.nombre} ${d.apellidos}.`];
+  if (d.asiste === 'No') l.push('No podremos ir a la boda, ¡pero os mandamos un abrazo enorme!');
+  else {
+    l.push(`Confirmo que vamos a la boda ${d.personas.length === 1 ? 'yo' : d.personas.length + ' personas'}:`);
+    for (const p of d.personas) l.push(`- ${p.nombre}${p.nino ? ' (niño/a)' : ''}${p.alergias ? ` · alergias: ${p.alergias}` : ''}`);
+    l.push(`Habitación: ${d.habitacion}`, `Autobús: ${d.autobus}${d.plazasAutobus ? ` (${d.plazasAutobus} plazas)` : ''}`,
+      `Transporte en Villarrobledo: ${d.vehiculo}${d.vehiculoDetalle ? ` (${d.vehiculoDetalle})` : ''}`);
+  }
+  if (d.mensaje) l.push('', d.mensaje);
+  return l.join('\n');
+};
 
-        <article class="card reveal">
-          <h3>Autobús</h3>
-          <p>Habrá un servicio de autobús <strong>gratuito</strong> con salida desde el lugar de la celebración, para que puedas disfrutar sin preocuparte del coche.</p>
-          <p class="muted">Os confirmaremos los horarios más adelante. Si vas a usarlo, márcalo en el formulario para reservarte plaza.</p>
-        </article>
-      </div>
-    </section>
+let enviando = false;
+const enviar = async () => {
+  if (enviando) return;
+  const d = datos(), f = falta(d);
+  if (f) { $('aviso').textContent = f[1]; $(f[0]).focus(); return; }
+  if (!LISTA) {
+    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto(d))}`, '_blank', 'noopener');
+    $('aviso').textContent = 'Pulsa enviar en WhatsApp para que nos llegue.';
+    $('roma').classList.add('suelta');
+    return;
+  }
+  enviando = true; $('enviar').disabled = true;
+  $('aviso').textContent = 'Enviando…';
+  try {
+    // Sin cabeceras: así Google lo acepta sin petición previa de CORS.
+    const r = await fetch(LISTA, {method: 'POST', body: JSON.stringify(d)});
+    if (!(await r.json()).ok) throw 0;
+    $('aviso').textContent = d.asiste === 'Sí' ? '¡Apuntados! Nos vemos el 26 de junio.' : 'Recibido. Os echaremos de menos.';
+    $('roma').classList.add('suelta');
+  } catch { $('aviso').textContent = 'No se ha podido enviar. Comprueba la conexión y vuelve a pulsar el botón.'; }
+  enviando = false; $('enviar').disabled = false;
+};
 
-    <!-- CONFIRMACIÓN -->
-    <section id="confirmar" class="section section--tinted">
-      <div class="section__head reveal">
-        <p class="eyebrow">¿Nos acompañas?</p>
-        <h2>Confirma tu asistencia</h2>
-        <p class="muted">Rellena un solo formulario por familia o grupo. Nos ayudará muchísimo a organizarlo todo.</p>
-      </div>
+$('f').addEventListener('input', e => {
+  $('aviso').textContent = '';
+  if (e.target.id === 'nombre' || e.target.id === 'apellidos') rellenaPrimera();
+});
+$('plazas').addEventListener('change', () => { plazasTocadas = true; });
+$('f').addEventListener('change', e => { if (e.target.id === 'num') { pintaPersonas(); rellenaPrimera(); } muestra(); });
+$('f').addEventListener('submit', e => { e.preventDefault(); enviar(); });
+$('roma').addEventListener('click', () => $('roma').classList.toggle('suelta'));
+}
+</script>
 
-      <form id="rsvp" class="rsvp reveal" novalidate>
-        <fieldset>
-          <legend>¿Quién rellena el formulario?</legend>
-          <div class="row">
-            <label class="field">
-              <span>Nombre</span>
-              <input type="text" name="nombre" autocomplete="given-name" required>
-            </label>
-            <label class="field">
-              <span>Apellidos</span>
-              <input type="text" name="apellidos" autocomplete="family-name" required>
-            </label>
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend>¿Asistiréis a nuestra boda?</legend>
-          <div class="choices">
-            <label class="choice"><input type="radio" name="asiste" value="Sí" required><span>¡Sí, allí estaremos!</span></label>
-            <label class="choice"><input type="radio" name="asiste" value="No"><span>No podremos ir</span></label>
-          </div>
-        </fieldset>
-
-        <div id="si-asiste" hidden>
-          <fieldset>
-            <legend>¿Cuántas personas vendréis?</legend>
-            <p class="hint">Escribe el nombre completo de cada persona, incluyéndote a ti y también a los niños.</p>
-            <label class="field field--short">
-              <span>Número de personas</span>
-              <select name="numPersonas" id="numPersonas"></select>
-            </label>
-            <div id="invitados" class="guests"></div>
-          </fieldset>
-
-          <fieldset>
-            <legend>¿Quieres que te reservemos habitación?</legend>
-            <p class="hint">Nos encargamos nosotros de la reserva; el coste corre a cargo de cada invitado.</p>
-            <div class="choices choices--grid">
-              <label class="choice"><input type="radio" name="habitacion" value="No" checked><span>No, gracias</span></label>
-              <label class="choice"><input type="radio" name="habitacion" value="Individual (46 €)"><span>Individual · 46 €</span></label>
-              <label class="choice"><input type="radio" name="habitacion" value="Doble (60 €)"><span>Doble · 60 €</span></label>
-              <label class="choice"><input type="radio" name="habitacion" value="Triple (78 €)"><span>Triple · 78 €</span></label>
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>¿Necesitaréis autobús?</legend>
-            <p class="hint">Saldrá desde el lugar de la celebración y es gratuito.</p>
-            <div class="choices">
-              <label class="choice"><input type="radio" name="autobus" value="Sí"><span>Sí</span></label>
-              <label class="choice"><input type="radio" name="autobus" value="No" checked><span>No</span></label>
-            </div>
-            <label class="field field--short" id="plazasWrap" hidden>
-              <span>¿Cuántas plazas?</span>
-              <select name="plazasAutobus" id="plazasAutobus"></select>
-            </label>
-          </fieldset>
-
-          <fieldset>
-            <legend>¿Necesitaréis vehículo en Villarrobledo?</legend>
-            <p class="hint">Por ejemplo, si llegáis en tren o en autobús y no tenéis cómo moveros por el pueblo o hasta Casa Lorenzo.</p>
-            <div class="choices">
-              <label class="choice"><input type="radio" name="vehiculo" value="Sí"><span>Sí</span></label>
-              <label class="choice"><input type="radio" name="vehiculo" value="No" checked><span>No</span></label>
-            </div>
-            <label class="field" id="vehiculoWrap" hidden style="margin-top:1rem">
-              <span>Cuéntanos un poco</span>
-              <input type="text" name="vehiculoDetalle" placeholder="Ej.: llegamos en tren el viernes por la tarde, somos 2">
-            </label>
-          </fieldset>
-        </div>
-
-        <fieldset>
-          <legend>¿Algo más que quieras decirnos?</legend>
-          <label class="field">
-            <span class="sr-only">Mensaje para los novios</span>
-            <textarea name="mensaje" rows="3" placeholder="Un mensaje para los novios, una canción que no puede faltar…"></textarea>
-          </label>
-        </fieldset>
-
-        <p class="form-error" id="formError" role="alert" hidden></p>
-        <button type="submit" class="btn btn--full" id="submitBtn">Enviar confirmación</button>
-      </form>
-
-      <div id="gracias" class="thanks" hidden tabindex="-1">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40s-14-8.5-14-19a8 8 0 0 1 14-5.3A8 8 0 0 1 38 21c0 10.5-14 19-14 19z"/></svg>
-        <h3 id="graciasTitulo">¡Gracias!</h3>
-        <p id="graciasTexto"></p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <p class="footer__names">María <span class="amp">&amp;</span> Sergio</p>
-    <p>26 de junio de 2027 · Casa Lorenzo · Villarrobledo</p>
-  </footer>
-
-  <script src="js/config.js"></script>
-  <script src="js/main.js"></script>
 </body>
 </html>
