@@ -1,56 +1,45 @@
-# Invitación digital · María & Sergio
+# Boda de María y Sergio
 
-Boda el **26 de junio de 2027** en **Casa Lorenzo, Villarrobledo (Albacete)**.
+Invitación digital: **sábado 26 de junio de 2027, Casa Lorenzo (Villarrobledo, Albacete)**.
 
-- 19:00 Ceremonia
-- 20:15 Cóctel
-- 21:30 Cena
+| Hora  | Qué        |
+|-------|------------|
+| 19:00 | Ceremonia  |
+| 20:15 | Cóctel     |
+| 21:30 | Cena       |
 
-Web estática (HTML + CSS + JS, sin dependencias) con portada, cuenta atrás, programa, mapa, galería,
-información de alojamiento y autobús, y formulario de confirmación que guarda las respuestas en Google Sheets.
-
-## Estructura
+Página estática, sin dependencias ni compilación.
 
 ```
-index.html                 Página
-css/styles.css             Estilos
-js/config.js               ← URL de Apps Script y ajustes
-js/main.js                 Cuenta atrás, animaciones y formulario
-img/                       Fotos (provisionales) y favicon
-apps-script/Code.gs        Código para pegar en Google Apps Script
-boda-maria-sergio.ics      Evento para "Añadir al calendario"
+index.html               La invitación (estilos y código dentro)
+img/                     Fotos: portada.jpg (la principal), galeria-1..3.jpg, og.jpg (vista previa al compartir)
+img/roma.jpg, sobre.png, morro.png   Montaje de Roma con el sobre: van juntas
+fuentes/                 Letras (Imperial Script y Alegreya)
+apps-script/Code.gs      Código para la hoja de Google
+boda-maria-sergio.ics    Evento para «Otro calendario» (iPhone, Outlook)
 ```
-
-## Conectar con Google Sheets
-
-1. Abre la hoja de cálculo de confirmaciones.
-2. Menú **Extensiones → Apps Script**.
-3. Borra lo que haya y pega el contenido de `apps-script/Code.gs`. Guarda (icono del disquete).
-4. Arriba a la derecha: **Implementar → Nueva implementación**.
-   - Tipo (rueda dentada): **Aplicación web**
-   - Ejecutar como: **Yo**
-   - Quién tiene acceso: **Cualquier usuario**
-5. Pulsa **Implementar**, autoriza los permisos con tu cuenta y copia la **URL de la aplicación web** (termina en `/exec`).
-6. Pega esa URL en `js/config.js`, en `APPS_SCRIPT_URL`.
-
-Las respuestas aparecen en una pestaña nueva llamada **Confirmaciones** (se crea sola con el primer envío),
-con una fila por formulario: nombre, si asiste, nº de personas, adultos/niños, nombres de los asistentes,
-alergias de cada uno, habitación, autobús, si necesitan vehículo en Villarrobledo y mensaje.
-
-> Si cambias el código de Apps Script más adelante: **Implementar → Gestionar implementaciones → editar → Nueva versión**,
-> así la URL sigue siendo la misma.
-
-## Publicar en GitHub Pages
-
-1. Sube los cambios a `main`.
-2. En GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)`**.
-3. La invitación quedará en `https://jmoreeno18.github.io/boda2/`.
-
-## Cambiar las fotos
-
-Sustituye los archivos de `img/` manteniendo los nombres (`cascada.jpg` es la portada).
-Conviene que pesen menos de ~600 KB (lado largo de unos 1600 px).
 
 ## Probar en local
 
-Abre `index.html` en el navegador o, mejor, lanza un servidor: `npx serve .` o `python -m http.server`.
+```bash
+npx serve .
+```
+
+## Conectar la hoja de Google
+
+1. En la hoja: **Extensiones > Apps Script**. Borra lo que haya, pega `apps-script/Code.gs` y guarda.
+2. En el desplegable junto a **Ejecutar**, elige `ponerBonita` y pulsa **Ejecutar**. Crea las pestañas **Confirmaciones** y **Resumen** sin tocar las que ya tengáis.
+3. **Implementar > Nueva implementación > Aplicación web**. Ejecutar como: tú. Quién tiene acceso: **Cualquier usuario** (no «con cuenta de Google»).
+4. Copia la dirección que acaba en `/exec` en `LISTA`, al final de `index.html`.
+5. Abre esa dirección en el navegador: debe decir que el formulario está conectado.
+
+Si cambias el código más adelante: **Implementar > Gestionar implementaciones > lápiz > Nueva versión**. Así la dirección no cambia.
+
+Sin `LISTA`, el formulario abre WhatsApp con la respuesta escrita (número en `WHATSAPP`).
+
+## Publicar
+
+- **Netlify:** conecta el repositorio y despliega sin configurar nada.
+- **GitHub Pages:** Settings > Pages > `main` / `(root)`. Con el repositorio privado hace falta un plan de pago de GitHub.
+
+La vista previa de WhatsApp necesita la dirección completa de `img/og.jpg`: cuando tengas la web publicada, cambia `og:image` por `https://tu-direccion/img/og.jpg`.
